@@ -1,6 +1,6 @@
-# 🍹 DrinkAndGo – E-commerce Web Application
+–E-commerce Web Application
 
-DrinkAndGo is a full-stack e-commerce web application built using ASP.NET Core MVC. It allows users to browse drinks, add items to cart, and place orders through a clean and responsive interface.
+It is a full-stack e-commerce web application built using ASP.NET Core MVC. It allows users to browse drinks, add items to cart, and place orders through a clean and responsive interface.
 
 ---
 
