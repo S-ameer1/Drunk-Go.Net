@@ -1,0 +1,6 @@
+bin/
+obj/
+.vs/
+wwwroot/lib/
+node_modules/
+/Users/mohammadsameer/Downloads/DrinkAndGo-master/src/DrinkAndGo/wwwroot
